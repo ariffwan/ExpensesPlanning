@@ -1,0 +1,271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\models\\budgetplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\models\\budgetplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\controllers\\budgetdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\controllers\\budgetdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\views\\budgetdetail\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\views\\budgetdetail\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\controllers\\budgetplancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\controllers\\budgetplancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\views\\budgetplan\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\views\\budgetplan\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\views\\budgetplan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\views\\budgetplan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\views\\budgetplan\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\views\\budgetplan\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\controllers\\budgetdailycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\controllers\\budgetdailycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|c:\\users\\ariff\\source\\repos\\expensesplanning\\expensesplanning\\views\\budgetplan\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D811CA9C-BB0F-4271-AE96-A609EC5F6382}|ExpensesPlanning\\ExpensesPlanning.csproj|solutionrelative:expensesplanning\\views\\budgetplan\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BudgetPlan.cs",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Models\\BudgetPlan.cs",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Models\\BudgetPlan.cs",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Models\\BudgetPlan.cs",
+              "RelativeToolTip": "ExpensesPlanning\\Models\\BudgetPlan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T03:29:08.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Startup.cs",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Startup.cs",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Startup.cs",
+              "RelativeToolTip": "ExpensesPlanning\\Startup.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvz0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T02:54:33.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ExpensesPlanning\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAAAO0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T02:23:16.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\BudgetPlan\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Views\\BudgetPlan\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\BudgetPlan\\Delete.cshtml",
+              "RelativeToolTip": "ExpensesPlanning\\Views\\BudgetPlan\\Delete.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T02:17:09.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BudgetDailyController.cs",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Controllers\\BudgetDailyController.cs",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Controllers\\BudgetDailyController.cs",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Controllers\\BudgetDailyController.cs",
+              "RelativeToolTip": "ExpensesPlanning\\Controllers\\BudgetDailyController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAYwGQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T01:53:39.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\BudgetPlan\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Views\\BudgetPlan\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\BudgetPlan\\Index.cshtml",
+              "RelativeToolTip": "ExpensesPlanning\\Views\\BudgetPlan\\Index.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADQAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T08:44:35.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "ExpensesPlanning\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-11T06:55:56.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ExpensesPlanning\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAA8wFkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T06:48:03.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\BudgetPlan\\Details.cshtml",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Views\\BudgetPlan\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\BudgetPlan\\Details.cshtml",
+              "RelativeToolTip": "ExpensesPlanning\\Views\\BudgetPlan\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-11T06:59:34.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "ExpensesPlanning\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwCoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T06:51:38.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BudgetDetailController.cs",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Controllers\\BudgetDetailController.cs",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Controllers\\BudgetDetailController.cs",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Controllers\\BudgetDetailController.cs",
+              "RelativeToolTip": "ExpensesPlanning\\Controllers\\BudgetDetailController.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAEwBMBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T06:40:14.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\BudgetDetail\\Create.cshtml",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Views\\BudgetDetail\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\BudgetDetail\\Create.cshtml",
+              "RelativeToolTip": "ExpensesPlanning\\Views\\BudgetDetail\\Create.cshtml",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAmwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-11T06:39:47.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\BudgetPlan\\Create.cshtml",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Views\\BudgetPlan\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Views\\BudgetPlan\\Create.cshtml",
+              "RelativeToolTip": "ExpensesPlanning\\Views\\BudgetPlan\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-11T06:38:49.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BudgetPlanController.cs",
+              "DocumentMoniker": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Controllers\\BudgetPlanController.cs",
+              "RelativeDocumentMoniker": "ExpensesPlanning\\Controllers\\BudgetPlanController.cs",
+              "ToolTip": "C:\\Users\\ariff\\source\\repos\\ExpensesPlanning\\ExpensesPlanning\\Controllers\\BudgetPlanController.cs",
+              "RelativeToolTip": "ExpensesPlanning\\Controllers\\BudgetPlanController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwCcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T06:38:43.892Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1908,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
