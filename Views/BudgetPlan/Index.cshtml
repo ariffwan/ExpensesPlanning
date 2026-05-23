@@ -1,0 +1,53 @@
+﻿@model IEnumerable<ExpensesPlanning.Models.BudgetPlan>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.month)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.year)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.createddate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.accountid)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.month)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.year)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.createddate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.accountid)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.budgetplanid">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.budgetplanid">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.budgetplanid">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

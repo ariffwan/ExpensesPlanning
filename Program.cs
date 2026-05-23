@@ -1,0 +1,25 @@
+using ExpensesPlanning;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.Extensions.Hosting;
+using DotNetEnv;
+
+namespace ExpensesPlanning
+{
+	public class Program
+	{
+		public static void Main(string[] args)
+		{
+			Env.Load(); // Load environment variables from .env file
+
+			CreateHostBuilder(args).Build().Run();
+		}
+
+		public static IHostBuilder CreateHostBuilder(string[] args) =>
+			Host.CreateDefaultBuilder(args)
+				//.UseSerilog((context, configuration) => configuration.ReadFrom.Configuration(context.Configuration))
+				.ConfigureWebHostDefaults(webBuilder =>
+				{
+					webBuilder.UseStartup<Startup>();
+				});
+	}
+}

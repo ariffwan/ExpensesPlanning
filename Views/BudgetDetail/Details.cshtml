@@ -1,0 +1,54 @@
+﻿@model ExpensesPlanning.Models.BudgetDetail
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>BudgetDetail</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.name)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.name)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.plannedamount)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.plannedamount)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.actualamount)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.actualamount)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.differencesamount)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.differencesamount)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.remarks)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.remarks)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.budgetplanid)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.budgetplanid)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.budgetdetailid">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>

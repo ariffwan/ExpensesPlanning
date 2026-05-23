@@ -1,0 +1,59 @@
+﻿@model ExpensesPlanning.Models.BudgetDetail
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>BudgetDetail</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="budgetdetailid" />
+            <div class="form-group">
+                <label asp-for="name" class="control-label"></label>
+                <input asp-for="name" class="form-control" />
+                <span asp-validation-for="name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="plannedamount" class="control-label"></label>
+                <input asp-for="plannedamount" class="form-control" />
+                <span asp-validation-for="plannedamount" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="actualamount" class="control-label"></label>
+                <input asp-for="actualamount" class="form-control" />
+                <span asp-validation-for="actualamount" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="differencesamount" class="control-label"></label>
+                <input asp-for="differencesamount" class="form-control" />
+                <span asp-validation-for="differencesamount" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="remarks" class="control-label"></label>
+                <input asp-for="remarks" class="form-control" />
+                <span asp-validation-for="remarks" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="budgetplanid" class="control-label"></label>
+                <input asp-for="budgetplanid" class="form-control" />
+                <span asp-validation-for="budgetplanid" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
